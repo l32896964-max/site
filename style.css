@@ -1,0 +1,188 @@
+body {
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    background: #f2f3f5;
+    color: #111;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* HEADER (ИСПРАВЛЕН) */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+
+    backdrop-filter: blur(10px);
+    background: rgba(255,255,255,0.35);
+
+    z-index: 9999; /* 🔥 ВСЕГДА СВЕРХУ */
+}
+
+.logo {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* NAV FIX */
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: nowrap;
+}
+
+nav a {
+    white-space: nowrap; /* 🔥 НЕ ПЕРЕНОСИТСЯ */
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1600585152915-d208bec867a1?q=80&w=1600') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(20px);
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* КНОПКИ */
+button,
+.contact-buttons a {
+    padding: 14px 26px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    background: linear-gradient(135deg, #ff7a00, #ff9a2a);
+    border: none;
+    cursor: pointer;
+}
+
+/* SERVICES */
+.services {
+    padding: 120px 40px 100px; /* отступ сверху из-за fixed header */
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.6);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 300px;
+}
+
+/* PROJECTS */
+.projects {
+    padding: 100px 40px;
+    text-align: center;
+}
+
+/* СЛАЙДЕР */
+.slider {
+    max-width: 1000px;
+    margin: 40px auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    gap: 20px;
+    transition: transform 0.4s ease;
+}
+
+.slides img {
+    width: 280px;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+
+/* КНОПКИ СЛАЙДЕРА */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.35);
+    color: white;
+    border: none;
+    font-size: 26px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.prev { left: 5px; }
+.next { right: 5px; }
+
+/* CONTACT */
+.contact {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/* ФОРМА */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 300px;
+    margin: 20px auto;
+}
+
+input {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* 🔥 КНОПКИ ВНИЗУ (КРАСИВО) */
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* расстояние между кнопками */
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-buttons a {
+    min-width: 140px;
+    text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    nav {
+        display: none;
+    }
+
+    .slides img {
+        width: 80%;
+    }
+
+    .contact-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}

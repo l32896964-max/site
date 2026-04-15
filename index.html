@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Premium Build</title>
+
+    <meta name="description" content="Строительство домов под ключ в Красноярске">
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">PREMIUM BUILD</div>
+    <nav>
+        <a href="#services">Услуги</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contact">Контакты</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Строительство домов под ключ</h1>
+        <p>Премиум качество. Надёжность. Сроки.</p>
+        <button onclick="scrollToContact()">Оставить заявку</button>
+    </div>
+</section>
+
+<section id="services" class="services">
+    <h2>Услуги</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Строительство домов</h3>
+            <p>Полный цикл работ</p>
+        </div>
+
+        <div class="card">
+            <h3>Ремонт</h3>
+            <p>Любая сложность</p>
+        </div>
+
+        <div class="card">
+            <h3>Кровля</h3>
+            <p>Надёжные решения</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Проекты</h2>
+
+    <div class="slider">
+        <button class="prev" onclick="prevSlide()">‹</button>
+
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1600585152915-d208bec867a1?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?q=80&w=1200">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200">
+        </div>
+
+        <button class="next" onclick="nextSlide()">›</button>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Оставьте заявку</h2>
+
+    <form onsubmit="sendToTelegram(event)">
+        <input type="text" id="name" placeholder="Имя" required>
+        <input type="tel" id="phone" placeholder="Телефон" required>
+        <button type="submit">Отправить</button>
+    </form>
+
+    <div class="contact-buttons">
+        <a href="tel:+79991234567">Позвонить</a>
+        <a href="https://wa.me/79991234567">WhatsApp</a>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
